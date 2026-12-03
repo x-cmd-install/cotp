@@ -50,22 +50,22 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 427 · **Open PRs**: 10 · **Closed issues**: 59 · **Open issues**: 1 · **Commits**: 1521
+- **Releases**: 52 · **Merged PRs**: 427 · **Open PRs**: 11 · **Closed issues**: 59 · **Open issues**: 1 · **Commits**: 1521
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 8 | 0 | 1 | 0 |
-| last60d | 2026-10-03 | 3 | 3 | 9 | 2 | 1 | 10 |
-| 90d | 2026-09-03 | 3 | 3 | 9 | 2 | 1 | 10 |
-| last180d | 2026-06-05 | 4 | 7 | 10 | 3 | 1 | 17 |
-| 360d | 2025-12-07 | 7 | 19 | 10 | 8 | 1 | 41 |
-| last720d | 2024-12-12 | 12 | 78 | 10 | 11 | 1 | 234 |
+| 30d | 2026-11-03 | 0 | 0 | 9 | 0 | 1 | 0 |
+| last60d | 2026-10-04 | 3 | 3 | 10 | 2 | 1 | 10 |
+| 90d | 2026-09-04 | 3 | 3 | 10 | 2 | 1 | 10 |
+| last180d | 2026-06-06 | 4 | 7 | 11 | 3 | 1 | 17 |
+| 360d | 2025-12-08 | 7 | 19 | 11 | 8 | 1 | 41 |
+| last720d | 2024-12-13 | 12 | 78 | 11 | 11 | 1 | 234 |
 
 ## Distribution status
 
-Reported by **40** distros on [repology.org](https://repology.org/project/cotp). **16** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
+Reported by **39** distros on [repology.org](https://repology.org/project/cotp). **15** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -88,4 +88,4 @@ Install metadata for cotp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:12:03Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:51:06Z._
