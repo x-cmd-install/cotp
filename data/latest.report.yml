@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.11.1"
   latestRelease: "v1.11.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T20:11:43Z
+  collectedAt: 2026-12-03T23:50:59Z
 timeline:
   created: 2020-12-20
   lastCommit: 2026-10-26
@@ -20,7 +20,7 @@ popularity:
   fork: 29
   release: 52
   contributor: 12
-  pullRequest: 648
+  pullRequest: 649
   issue: 60
 language:
   Rust: 224527
@@ -29,63 +29,63 @@ language:
 totalBytes: 234734
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
-    openPR: 8
+    openPR: 9
     closedIssue: 0
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 3
     mergedPR: 3
-    openPR: 9
+    openPR: 10
     closedIssue: 2
     openIssue: 1
     commit: 10
   last90d:
-    since: 2026-09-03
+    since: 2026-09-04
     release: 3
     mergedPR: 3
-    openPR: 9
+    openPR: 10
     closedIssue: 2
     openIssue: 1
     commit: 10
   last180d:
-    since: 2026-06-05
+    since: 2026-06-06
     release: 4
     mergedPR: 7
-    openPR: 10
+    openPR: 11
     closedIssue: 3
     openIssue: 1
     commit: 17
   last360d:
-    since: 2025-12-07
+    since: 2025-12-08
     release: 7
     mergedPR: 19
-    openPR: 10
+    openPR: 11
     closedIssue: 8
     openIssue: 1
     commit: 41
   last720d:
-    since: 2024-12-12
+    since: 2024-12-13
     release: 12
     mergedPR: 78
-    openPR: 10
+    openPR: 11
     closedIssue: 11
     openIssue: 1
     commit: 234
 total:
   release: 52
   mergedPR: 427
-  openPR: 10
+  openPR: 11
   closedIssue: 59
   openIssue: 1
   commit: 1521
 ---
 path: /home/runner/.x-repo/github.com/replydev/cotp
-collectedAt: 2026-12-02T20:11:47Z
+collectedAt: 2026-12-03T23:51:00Z
 loc:
   Rust:
     code: 6070
