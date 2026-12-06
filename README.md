@@ -46,38 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 400 · **Forks**: 29 · **Open issues**: 60 · **Contributors**: 12
+- **Stars**: 400 · **Forks**: 30 · **Open issues**: 60 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 427 · **Open PRs**: 11 · **Closed issues**: 59 · **Open issues**: 1 · **Commits**: 1521
+- **Releases**: 52 · **Merged PRs**: 427 · **Open PRs**: 12 · **Closed issues**: 59 · **Open issues**: 1 · **Commits**: 1521
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 8 | 0 | 1 | 0 |
-| last60d | 2026-10-06 | 3 | 3 | 10 | 2 | 1 | 10 |
-| 90d | 2026-09-06 | 3 | 3 | 10 | 2 | 1 | 10 |
-| last180d | 2026-06-08 | 4 | 7 | 11 | 3 | 1 | 17 |
-| 360d | 2025-12-10 | 7 | 19 | 11 | 8 | 1 | 41 |
-| last720d | 2024-12-15 | 12 | 78 | 11 | 11 | 1 | 233 |
-
-## Distribution status
-
-Reported by **39** distros on [repology.org](https://repology.org/project/cotp). **15** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.9.10` | ⚠️ outdated |
-| Debian 14 | `1.9.10` | ⚠️ outdated |
-| Debian 13 | `1.9.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.9.7` | ⚠️ outdated |
-| Arch | `1.11.1` | ✅ latest |
-| Homebrew | `1.11.1` | ✅ latest |
-| Nix unstable | `1.11.1` | ✅ latest |
-| Void | `1.9.9` | ⚠️ outdated |
-| Alpine edge | `1.11.1` | ✅ latest |
+| 30d | 2026-11-06 | 0 | 0 | 9 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 3 | 3 | 11 | 2 | 1 | 10 |
+| 90d | 2026-09-07 | 3 | 3 | 11 | 2 | 1 | 10 |
+| last180d | 2026-06-09 | 4 | 7 | 12 | 3 | 1 | 17 |
+| 360d | 2025-12-11 | 7 | 19 | 12 | 8 | 1 | 41 |
+| last720d | 2024-12-16 | 12 | 78 | 12 | 11 | 1 | 233 |
 
 ## Improve this data
 
@@ -88,4 +72,4 @@ Install metadata for cotp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T06:05:55Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T05:54:02Z._
