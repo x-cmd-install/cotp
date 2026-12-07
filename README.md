@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 427 · **Open PRs**: 12 · **Closed issues**: 59 · **Open issues**: 1 · **Commits**: 1521
+- **Releases**: 52 · **Merged PRs**: 427 · **Open PRs**: 3 · **Closed issues**: 59 · **Open issues**: 1 · **Commits**: 1521
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 9 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 3 | 3 | 11 | 2 | 1 | 10 |
-| 90d | 2026-09-07 | 3 | 3 | 11 | 2 | 1 | 10 |
-| last180d | 2026-06-09 | 4 | 7 | 12 | 3 | 1 | 17 |
-| 360d | 2025-12-11 | 7 | 19 | 12 | 8 | 1 | 41 |
-| last720d | 2024-12-16 | 12 | 78 | 12 | 11 | 1 | 233 |
+| 30d | 2026-11-07 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-08 | 3 | 3 | 2 | 2 | 1 | 10 |
+| 90d | 2026-09-08 | 3 | 3 | 2 | 2 | 1 | 10 |
+| last180d | 2026-06-10 | 4 | 7 | 3 | 3 | 1 | 17 |
+| 360d | 2025-12-12 | 7 | 19 | 3 | 8 | 1 | 41 |
+| last720d | 2024-12-17 | 12 | 78 | 3 | 11 | 1 | 233 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for cotp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T05:54:02Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T06:19:46Z._
