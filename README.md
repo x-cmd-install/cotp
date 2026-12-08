@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 400 · **Forks**: 30 · **Open issues**: 60 · **Contributors**: 12
+- **Stars**: 401 · **Forks**: 30 · **Open issues**: 60 · **Contributors**: 12
 
 ## Totals (cumulative)
 
@@ -56,12 +56,28 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-08 | 3 | 3 | 2 | 2 | 1 | 10 |
-| 90d | 2026-09-08 | 3 | 3 | 2 | 2 | 1 | 10 |
-| last180d | 2026-06-10 | 4 | 7 | 3 | 3 | 1 | 17 |
-| 360d | 2025-12-12 | 7 | 19 | 3 | 8 | 1 | 41 |
-| last720d | 2024-12-17 | 12 | 78 | 3 | 11 | 1 | 233 |
+| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-09 | 3 | 3 | 2 | 2 | 1 | 10 |
+| 90d | 2026-09-09 | 3 | 3 | 2 | 2 | 1 | 10 |
+| last180d | 2026-06-11 | 4 | 7 | 3 | 3 | 1 | 17 |
+| 360d | 2025-12-13 | 7 | 19 | 3 | 8 | 1 | 41 |
+| last720d | 2024-12-18 | 12 | 77 | 3 | 11 | 1 | 233 |
+
+## Distribution status
+
+Reported by **39** distros on [repology.org](https://repology.org/project/cotp). **15** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.9.10` | ⚠️ outdated |
+| Debian 14 | `1.9.10` | ⚠️ outdated |
+| Debian 13 | `1.9.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.9.7` | ⚠️ outdated |
+| Arch | `1.11.1` | ✅ latest |
+| Homebrew | `1.11.1` | ✅ latest |
+| Nix unstable | `1.11.1` | ✅ latest |
+| Void | `1.9.9` | ⚠️ outdated |
+| Alpine edge | `1.11.1` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +88,4 @@ Install metadata for cotp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T06:19:46Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T09:54:08Z._
