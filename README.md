@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-20 | 3 | 3 | 6 | 2 | 1 | 10 |
-| 90d | 2026-09-20 | 3 | 3 | 6 | 2 | 1 | 10 |
-| last180d | 2026-06-22 | 4 | 6 | 7 | 3 | 1 | 16 |
-| 360d | 2025-12-24 | 7 | 19 | 7 | 7 | 1 | 41 |
-| last720d | 2024-12-29 | 12 | 76 | 7 | 11 | 1 | 229 |
+| 30d | 2026-11-20 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last60d | 2026-10-21 | 3 | 1 | 5 | 1 | 1 | 0 |
+| 90d | 2026-09-21 | 3 | 3 | 6 | 2 | 1 | 10 |
+| last180d | 2026-06-23 | 4 | 6 | 7 | 3 | 1 | 16 |
+| 360d | 2025-12-25 | 7 | 19 | 7 | 7 | 1 | 41 |
+| last720d | 2024-12-30 | 12 | 75 | 7 | 11 | 1 | 229 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for cotp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T03:55:18Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T03:43:23Z._
