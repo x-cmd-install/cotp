@@ -56,28 +56,12 @@ x install cotp
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-23 | 1 | 1 | 5 | 1 | 1 | 0 |
-| 90d | 2026-09-23 | 3 | 3 | 6 | 2 | 1 | 10 |
-| last180d | 2026-06-25 | 4 | 6 | 7 | 3 | 1 | 16 |
-| 360d | 2025-12-27 | 7 | 19 | 7 | 7 | 1 | 41 |
-| last720d | 2025-01-01 | 12 | 75 | 7 | 11 | 1 | 227 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/cotp) 上共有 **39** 个发行版报告此项目。**15** 个 ✅ 已是最新上游版本，**22** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.9.10` | ⚠️ outdated |
-| Debian 14 | `1.9.10` | ⚠️ outdated |
-| Debian 13 | `1.9.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.9.7` | ⚠️ outdated |
-| Arch | `1.11.1` | ✅ latest |
-| Homebrew | `1.11.1` | ✅ latest |
-| Nix unstable | `1.11.1` | ✅ latest |
-| Void | `1.9.9` | ⚠️ outdated |
-| Alpine edge | `1.11.1` | ✅ latest |
+| 30d | 2026-11-23 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last60d | 2026-10-24 | 1 | 1 | 5 | 1 | 1 | 0 |
+| 90d | 2026-09-24 | 3 | 3 | 6 | 2 | 1 | 10 |
+| last180d | 2026-06-26 | 4 | 6 | 7 | 3 | 1 | 16 |
+| 360d | 2025-12-28 | 7 | 19 | 7 | 7 | 1 | 41 |
+| last720d | 2025-01-02 | 12 | 75 | 7 | 11 | 1 | 227 |
 
 ## 改进这些数据
 
@@ -88,4 +72,4 @@ cotp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T05:38:02Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T04:51:33Z._

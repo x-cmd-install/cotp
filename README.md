@@ -56,28 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-23 | 1 | 1 | 5 | 1 | 1 | 0 |
-| 90d | 2026-09-23 | 3 | 3 | 6 | 2 | 1 | 10 |
-| last180d | 2026-06-25 | 4 | 6 | 7 | 3 | 1 | 16 |
-| 360d | 2025-12-27 | 7 | 19 | 7 | 7 | 1 | 41 |
-| last720d | 2025-01-01 | 12 | 75 | 7 | 11 | 1 | 227 |
-
-## Distribution status
-
-Reported by **39** distros on [repology.org](https://repology.org/project/cotp). **15** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.9.10` | ⚠️ outdated |
-| Debian 14 | `1.9.10` | ⚠️ outdated |
-| Debian 13 | `1.9.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.9.7` | ⚠️ outdated |
-| Arch | `1.11.1` | ✅ latest |
-| Homebrew | `1.11.1` | ✅ latest |
-| Nix unstable | `1.11.1` | ✅ latest |
-| Void | `1.9.9` | ⚠️ outdated |
-| Alpine edge | `1.11.1` | ✅ latest |
+| 30d | 2026-11-23 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last60d | 2026-10-24 | 1 | 1 | 5 | 1 | 1 | 0 |
+| 90d | 2026-09-24 | 3 | 3 | 6 | 2 | 1 | 10 |
+| last180d | 2026-06-26 | 4 | 6 | 7 | 3 | 1 | 16 |
+| 360d | 2025-12-28 | 7 | 19 | 7 | 7 | 1 | 41 |
+| last720d | 2025-01-02 | 12 | 75 | 7 | 11 | 1 | 227 |
 
 ## Improve this data
 
@@ -88,4 +72,4 @@ Install metadata for cotp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T05:38:02Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T04:51:32Z._
