@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 403 · **Forks**: 31 · **Open issues**: 60 · **Contributors**: 12
+- **Stars**: 403 · **Forks**: 31 · **Open issues**: 61 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 427 · **Open PRs**: 7 · **Closed issues**: 59 · **Open issues**: 1 · **Commits**: 1521
+- **Releases**: 52 · **Merged PRs**: 427 · **Open PRs**: 7 · **Closed issues**: 59 · **Open issues**: 2 · **Commits**: 1521
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 5 | 0 | 1 | 0 |
-| 90d | 2026-09-27 | 3 | 3 | 6 | 2 | 1 | 10 |
-| last180d | 2026-06-29 | 4 | 6 | 7 | 3 | 1 | 16 |
-| 360d | 2025-12-31 | 7 | 19 | 7 | 7 | 1 | 41 |
-| last720d | 2025-01-05 | 12 | 75 | 7 | 11 | 1 | 227 |
+| 30d | 2026-11-28 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 5 | 0 | 2 | 0 |
+| 90d | 2026-09-29 | 3 | 3 | 6 | 2 | 2 | 10 |
+| last180d | 2026-07-01 | 4 | 6 | 7 | 3 | 2 | 16 |
+| 360d | 2026-01-02 | 7 | 19 | 7 | 7 | 2 | 41 |
+| last720d | 2025-01-07 | 12 | 74 | 7 | 11 | 2 | 227 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for cotp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T04:39:54Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T04:51:54Z._
