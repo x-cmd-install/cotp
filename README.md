@@ -50,18 +50,34 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 427 · **Open PRs**: 8 · **Closed issues**: 59 · **Open issues**: 2 · **Commits**: 1521
+- **Releases**: 52 · **Merged PRs**: 427 · **Open PRs**: 8 · **Closed issues**: 60 · **Open issues**: 1 · **Commits**: 1521
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 6 | 0 | 2 | 0 |
-| 90d | 2026-10-01 | 3 | 3 | 7 | 2 | 2 | 10 |
-| last180d | 2026-07-03 | 4 | 6 | 8 | 3 | 2 | 16 |
-| 360d | 2026-01-04 | 7 | 19 | 8 | 7 | 2 | 41 |
-| last720d | 2025-01-09 | 12 | 72 | 8 | 11 | 2 | 223 |
+| 30d | 2026-12-01 | 0 | 0 | 6 | 1 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 6 | 1 | 1 | 0 |
+| 90d | 2026-10-02 | 3 | 3 | 7 | 3 | 1 | 10 |
+| last180d | 2026-07-04 | 4 | 6 | 8 | 4 | 1 | 16 |
+| 360d | 2026-01-05 | 7 | 19 | 8 | 8 | 1 | 41 |
+| last720d | 2025-01-10 | 12 | 70 | 8 | 12 | 1 | 220 |
+
+## Distribution status
+
+Reported by **40** distros on [repology.org](https://repology.org/project/cotp). **15** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.9.10` | ⚠️ outdated |
+| Debian 14 | `1.9.10` | ⚠️ outdated |
+| Debian 13 | `1.9.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.9.7` | ⚠️ outdated |
+| Arch | `1.11.1` | ✅ latest |
+| Homebrew | `1.11.1` | ✅ latest |
+| Nix unstable | `1.11.1` | ✅ latest |
+| Void | `1.9.9` | ⚠️ outdated |
+| Alpine edge | `1.11.1` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +88,4 @@ Install metadata for cotp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:59:56Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:03:15Z._
